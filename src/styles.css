@@ -226,6 +226,22 @@ p {
   color: var(--muted);
 }
 
+.tag-waiting {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.tag-rejected {
+  background: #fef2f2;
+  color: var(--error);
+}
+
+.tag-approved,
+.tag-done {
+  background: #ecfdf5;
+  color: var(--ok);
+}
+
 .reason {
   margin-bottom: 0;
   padding: 8px 10px;

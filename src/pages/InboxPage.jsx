@@ -32,7 +32,11 @@ export default function InboxPage() {
     setMessage(null)
     try {
       const action = await api(`/documents/${document.id}/run-agent`, { method: 'POST' })
-      setMessage({ type: 'ok', text: `${document.supplier}: ${ACTION_LABELS[action.action]}. ${action.reason}` })
+      const text =
+        action.status === 'waiting'
+          ? `${document.supplier}: this needs a person. It is waiting in the Action log.`
+          : `${document.supplier}: ${ACTION_LABELS[action.action]}. ${action.reason}`
+      setMessage({ type: 'ok', text })
       await loadDocuments()
     } catch (error) {
       if (error.code === 'database_resting') setResting(true)

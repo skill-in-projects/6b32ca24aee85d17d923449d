@@ -10,6 +10,15 @@ export const STATUS_LABELS = {
   emailed: 'Supplier emailed',
   bank_details_updated: 'Bank details updated',
   approved: 'Approved',
+  waiting_approval: 'Waiting for approval',
+  rejected: 'Rejected',
+}
+
+export const ACTION_STATUS_LABELS = {
+  done: 'Done',
+  waiting: 'Waiting for approval',
+  approved: 'Approved',
+  rejected: 'Rejected',
 }
 
 export const ACTION_LABELS = {
