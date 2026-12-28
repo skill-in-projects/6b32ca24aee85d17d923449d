@@ -1,0 +1,9 @@
+{
+  "name": "Capture Desk",
+  "brief": "Capture Desk is a finance back office for supplier invoices, credit notes and emails, used by a small finance team. An AI agent takes one action on each document, such as filing it, emailing the supplier, updating bank details or approving payment. The main screens are the Inbox, where a clerk presses Run agent, and the Action log, which shows each action and why it was taken.",
+  "pages": [
+    { "name": "Home", "path": "/" },
+    { "name": "Inbox", "path": "/#/inbox" },
+    { "name": "Action log", "path": "/#/log" }
+  ]
+}
